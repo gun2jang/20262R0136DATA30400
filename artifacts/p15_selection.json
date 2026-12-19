@@ -1,0 +1,83 @@
+{
+  "selected": {
+    "name": "P14_incumbent",
+    "family": "P14",
+    "depth": 30,
+    "w": {
+      "P14": 0.65
+    }
+  },
+  "improved_over_p14": false,
+  "best_overall": {
+    "name": "P14+O3_d30_0.2667+0.5333",
+    "family": "P14+O3",
+    "depth": 30,
+    "w": {
+      "P14": 0.2667,
+      "O3": 0.5333
+    }
+  },
+  "best_overall_tune": [
+    0.8,
+    0.568645238095238
+  ],
+  "incumbent_tune": [
+    0.8,
+    0.5642281746031745
+  ],
+  "family_best": {
+    "P14": {
+      "name": "P14_incumbent",
+      "family": "P14",
+      "depth": 30,
+      "w": {
+        "P14": 0.65
+      }
+    },
+    "O1": {
+      "name": "O1_d50_w0.5",
+      "family": "O1",
+      "depth": 50,
+      "w": {
+        "O1": 0.5
+      }
+    },
+    "O3": {
+      "name": "O3_d30_w0.65",
+      "family": "O3",
+      "depth": 30,
+      "w": {
+        "O3": 0.65
+      }
+    },
+    "P14+O1": {
+      "name": "P14+O1_d30_0.4333+0.2167",
+      "family": "P14+O1",
+      "depth": 30,
+      "w": {
+        "P14": 0.4333,
+        "O1": 0.2167
+      }
+    },
+    "P14+O3": {
+      "name": "P14+O3_d30_0.2667+0.5333",
+      "family": "P14+O3",
+      "depth": 30,
+      "w": {
+        "P14": 0.2667,
+        "O3": 0.5333
+      }
+    },
+    "O1+O3": {
+      "name": "O1+O3_d30_0.325+0.325",
+      "family": "O1+O3",
+      "depth": 30,
+      "w": {
+        "O1": 0.325,
+        "O3": 0.325
+      }
+    }
+  },
+  "grid_size": 79,
+  "criterion": "tune R@10, then MRR@10, then cheaper (incumbent<single<ensemble, shallower); test only if tune R@10 strictly improves; holdout not used"
+}

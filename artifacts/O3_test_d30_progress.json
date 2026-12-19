@@ -1,0 +1,23 @@
+{
+  "identity": {
+    "model_sha": "6247689510d66083570db72b2eec8a577c977c1c3a529fec5102a3ffafe73a5a",
+    "idx_sha": "fe14a4d13a310ad0593e27ed28bae9b73c4acb74f97bc1d6b505aa61da8618ec",
+    "shape": [
+      19858,
+      30
+    ],
+    "batch": 16,
+    "manifest": "8a02496b3003e24e5c62c370c03c04717e69c296016b83f7f597740484e6035a"
+  },
+  "committed": 595740,
+  "public_redaction": {
+    "note": "Public redacted copy prepared for the GitHub repository. This is not the byte-original run record; original_sha256 is the SHA-256 of the original file. Only the listed fields changed.",
+    "original_sha256": "b5c62aaf2d75e5236e7a600d2abb7a89031000f6d11e7ca820bd5aad1d84e504",
+    "updated_fields": {
+      "identity.manifest": {
+        "original": "7be499bc7710da271c248d6472604c562678619f51103a2d4f5fcd4c57f1a81e",
+        "reason": "points to the public redacted manifest"
+      }
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "version": "final_night_v1",
+  "smoke": false,
+  "data": {
+    "catalog": "8862de3da0ad211eae04beff4dfeecabbc4ba68a346e014b63670bb9362f440d",
+    "train_gold": "8802f520f524f430ab796fc15ab14bb6acc6f6d0c414573faf5258798df4c80c",
+    "test_queries": "3f175c4a9517df20b15547b04f5ac556ccee56c51862d0ebc0705477429d87a8"
+  },
+  "bundle_sha": "a0dd4e9af75002673804c0ac45693157f81fd070665f06e07059e6ad6a001d92",
+  "p14_ep2_sha": "132451834a7c3e60aa37aa6554da4d61973bc7fb4e4ce51e3ac5855cccd06cc8",
+  "p14_tokens_sha": "b361cdb167e6c2c09d8d2a5a5df152611f305e6131b626052ae5d807c7b231d6",
+  "seed": 42,
+  "lr": 5e-06,
+  "epochs": 1,
+  "effective_groups": 8,
+  "micro_groups": 1,
+  "group_width": 8,
+  "pair_lambda": 0.3,
+  "warmup": 0.06,
+  "score_depth": 50,
+  "mining": {
+    "k": 16,
+    "pool": 64,
+    "high": 3,
+    "mid": 2,
+    "old_hard_cols": [
+      5,
+      6
+    ],
+    "weights": [
+      2.0,
+      2.0,
+      1.25
+    ],
+    "version": "tfidf_word12_char35_v1"
+  },
+  "public_redaction": {
+    "note": "Public redacted copy prepared for the GitHub repository. This is not the byte-original run record; original_sha256 is the SHA-256 of the original file. Only the listed fields changed.",
+    "original_sha256": "7be499bc7710da271c248d6472604c562678619f51103a2d4f5fcd4c57f1a81e",
+    "removed_fields": [
+      "gpu_uuid"
+    ],
+    "updated_fields": {
+      "bundle_sha": {
+        "original": "847374ff7bb286b5973d94c3ff1d8efde6e251e2365f5449b008fa7ac442274e",
+        "reason": "bundle repackaged without unused members"
+      }
+    }
+  }
+}

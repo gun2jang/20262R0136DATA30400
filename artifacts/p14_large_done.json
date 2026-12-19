@@ -1,0 +1,57 @@
+{
+  "identity": {
+    "manifest": "d808564f13751fcf361cdfb40e9103579a3e267b5f20937b3a571a835225bf97",
+    "commit": "71e5b576e857743818fc210401735a3d7f341ec8",
+    "mode": "large",
+    "epochs": 2,
+    "lr": 1e-05
+  },
+  "history": [
+    {
+      "arm": "large",
+      "epoch": 1,
+      "file": "large_ep1.pt",
+      "sha256": "cd5699a78c6a955fab55820d7642b99cea6a05f38876032d60b35152f07ba855",
+      "train_seconds": 6611.161313557997,
+      "loss": 1.4069005274057467,
+      "tune_R10": 0.783,
+      "tune_MRR10": 0.5611345238095239,
+      "updates": 2000,
+      "pairs_per_sec": 19.361197515707406
+    },
+    {
+      "arm": "large",
+      "epoch": 2,
+      "file": "large_ep2.pt",
+      "sha256": "132451834a7c3e60aa37aa6554da4d61973bc7fb4e4ce51e3ac5855cccd06cc8",
+      "train_seconds": 6551.777841224335,
+      "loss": 0.9166741295700142,
+      "tune_R10": 0.798,
+      "tune_MRR10": 0.5658079365079365,
+      "updates": 2000,
+      "pairs_per_sec": 19.53668196662794
+    }
+  ],
+  "best": {
+    "arm": "large",
+    "epoch": 2,
+    "file": "large_ep2.pt",
+    "sha256": "132451834a7c3e60aa37aa6554da4d61973bc7fb4e4ce51e3ac5855cccd06cc8",
+    "train_seconds": 6551.777841224335,
+    "loss": 0.9166741295700142,
+    "tune_R10": 0.798,
+    "tune_MRR10": 0.5658079365079365,
+    "updates": 2000,
+    "pairs_per_sec": 19.53668196662794
+  },
+  "public_redaction": {
+    "note": "Public redacted copy prepared for the GitHub repository. This is not the byte-original run record; original_sha256 is the SHA-256 of the original file. Only the listed fields changed.",
+    "original_sha256": "b3da856439995ff53d8f5915c88db7684fd5992dffb14192b474d7b19875994f",
+    "updated_fields": {
+      "identity.manifest": {
+        "original": "d6b7f83532001e4e521a78d77aed665e00490d9ea9c777eda252081f8908187a",
+        "reason": "points to the public redacted manifest"
+      }
+    }
+  }
+}

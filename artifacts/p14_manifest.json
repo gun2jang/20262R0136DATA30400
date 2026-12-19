@@ -1,0 +1,42 @@
+{
+  "version": "large_comparative_v1",
+  "smoke": false,
+  "cpu_only": false,
+  "data": {
+    "catalog": "8862de3da0ad211eae04beff4dfeecabbc4ba68a346e014b63670bb9362f440d",
+    "train_gold": "8802f520f524f430ab796fc15ab14bb6acc6f6d0c414573faf5258798df4c80c",
+    "test_queries": "3f175c4a9517df20b15547b04f5ac556ccee56c51862d0ebc0705477429d87a8"
+  },
+  "bundle_sha": "a0dd4e9af75002673804c0ac45693157f81fd070665f06e07059e6ad6a001d92",
+  "val_sha": "99cd9cb85fb97e97a3d32680e454d0af3ca46934a2d16b8bb0d501794bd744f5",
+  "test_sha": "d8415b2d30cf476f6a60157f23ef254a8f199fca50ae2015cfbaabfc4d617964",
+  "groups_sha": "8d3ffe2e38c5323933477ea5b6d2ef103a0c25bc5a297971dbb4a510c964fb3a",
+  "weights_sha": "f084d835b29c4beb8a9f126dea1ef06ab36c318a3e1622f22df83e770180fbbd",
+  "seed": 42,
+  "depth": 50,
+  "large_epochs": 2,
+  "comp_epochs": 1,
+  "micro_groups": 1,
+  "effective_groups": 8,
+  "large_batch": 16,
+  "comp_batch": 32,
+  "rates": [
+    1e-05,
+    1.5e-05
+  ],
+  "pair_lambda": 0.3,
+  "attribute_version": "attr_char_v1",
+  "public_redaction": {
+    "note": "Public redacted copy prepared for the GitHub repository. This is not the byte-original run record; original_sha256 is the SHA-256 of the original file. Only the listed fields changed.",
+    "original_sha256": "d6b7f83532001e4e521a78d77aed665e00490d9ea9c777eda252081f8908187a",
+    "removed_fields": [
+      "gpu_uuid"
+    ],
+    "updated_fields": {
+      "bundle_sha": {
+        "original": "847374ff7bb286b5973d94c3ff1d8efde6e251e2365f5449b008fa7ac442274e",
+        "reason": "bundle repackaged without unused members"
+      }
+    }
+  }
+}

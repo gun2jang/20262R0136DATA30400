@@ -1,0 +1,64 @@
+{
+  "k2_test_base_sha_matches_bundle": true,
+  "l4_rederived_from_components": true,
+  "o3_logits_identity": {
+    "idx_sha_equals_K2_top30": true,
+    "shape": true,
+    "committed_all_pairs": true,
+    "model_sha": true,
+    "finite": true
+  },
+  "p14_logits_identity": {
+    "idx_sha_equals_K2_top30": true,
+    "shape": true,
+    "committed_all_pairs": true,
+    "model_sha": true,
+    "finite": true
+  },
+  "O3_best_submission": {
+    "depth": 30,
+    "weights": [
+      0.65
+    ],
+    "l4_prior_weight": 0.35,
+    "rebuilt_sha256": "bd51f58fd52301cf3454dea41abfbe5dc1e68debfb3143b017d9cbbc3ef63919",
+    "expected_sha256": "bd51f58fd52301cf3454dea41abfbe5dc1e68debfb3143b017d9cbbc3ef63919",
+    "identical": true,
+    "dataframe_equal_rows_cols_order": true,
+    "rows": 19858,
+    "columns": [
+      "query_id",
+      "item_id_1",
+      "item_id_2",
+      "item_id_3",
+      "item_id_4",
+      "item_id_5",
+      "item_id_6",
+      "item_id_7",
+      "item_id_8",
+      "item_id_9",
+      "item_id_10"
+    ]
+  },
+  "P14_official_reference": {
+    "depth": 30,
+    "weights": [
+      0.65
+    ],
+    "l4_prior_weight": 0.35,
+    "rebuilt_sha256": "6f6c676c8404a28ddbdba7684a67e122264d81c7b60f5549d9d0f9d32072a724",
+    "expected_sha256": "6f6c676c8404a28ddbdba7684a67e122264d81c7b60f5549d9d0f9d32072a724",
+    "identical": true
+  },
+  "P14_plus_O3_reference": {
+    "depth": 30,
+    "weights": [
+      0.2667,
+      0.5333
+    ],
+    "l4_prior_weight": 0.2,
+    "rebuilt_sha256": "c11ac62a2a79891c6dc36eb55c5e01e496d4747b1e4f9869c4461948098df911",
+    "expected_sha256": "c11ac62a2a79891c6dc36eb55c5e01e496d4747b1e4f9869c4461948098df911",
+    "identical": true
+  }
+}

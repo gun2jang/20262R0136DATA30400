@@ -1,0 +1,5 @@
+{
+  "model": "microsoft/deberta-v3-large",
+  "requested_revision": "refs/pr/13",
+  "commit": "71e5b576e857743818fc210401735a3d7f341ec8"
+}
