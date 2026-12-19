@@ -21,14 +21,14 @@ artifacts/                # minimal dataset-derived artifacts (public redacted c
 legacy/
   README.md               # historical run environments and input/output paths
   00_*.ipynb ... 20_*.ipynb
-project_release.zip       # add the original course-provided archive here
+project_release.zip       # original course-provided archive (unmodified)
 ```
 
-The final notebook has no saved outputs or execution counts; the legacy notebooks retain their original code and have also had their outputs cleared. Do not edit the final notebook to change paths: work from the repository root. The provided dataset archive is intentionally not included in this package.
+The final notebook has no saved outputs or execution counts; the legacy notebooks retain their original code and have also had their outputs cleared. Do not edit the final notebook to change paths: work from the repository root. The course-provided dataset archive `project_release.zip` is included unmodified at the repository root; the notebook verifies its SHA-256 before use.
 
 ## 2. Reproduce the final submission from original score caches (recommended)
 
-Prerequisites: Python 3.11–3.12, Linux/macOS or WSL, and the unmodified original `project_release.zip`. The cached-score route was tested with Python 3.12, NumPy 2.3.5, pandas 2.2.3, scikit-learn 1.8.0, and SciPy 1.17.0. No GPU is needed. For the notebook UI, install JupyterLab or use VS Code's Python notebook kernel in this environment.
+Prerequisites: Python 3.11–3.12, Linux/macOS or WSL, and the unmodified original `project_release.zip` (included in this repository). The cached-score route was tested with Python 3.12, NumPy 2.3.5, pandas 2.2.3, scikit-learn 1.8.0, and SciPy 1.17.0. No GPU is needed. For the notebook UI, install JupyterLab or use VS Code's Python notebook kernel in this environment.
 
 ```bash
 python3 -m venv .venv
